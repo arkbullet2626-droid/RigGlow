@@ -16,7 +16,7 @@
     <DebugType>embedded</DebugType>
 
     <!-- Version is overridden by build.bat / the release workflow (-p:Version=x.y.z) -->
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Product>RigGlow</Product>
     <AssemblyTitle>RigGlow</AssemblyTitle>
     <Company>Opifex Studios</Company>

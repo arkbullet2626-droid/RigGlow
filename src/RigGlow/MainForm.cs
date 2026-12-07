@@ -156,7 +156,11 @@ public sealed class MainForm : Form
         status.Controls.Add(Row(_lightDot, _lightState));
         status.Controls.Add(Row(_fanDot, _fanState));
 
+        var discordRow = new Panel { Dock = DockStyle.Bottom, Height = 34, BackColor = Sidebar, Padding = new Padding(16, 6, 6, 6) };
+        discordRow.Controls.Add(new DiscordLink { Font = Small, NormalColor = Muted, HoverColor = Fg, BackColor = Sidebar, Location = new Point(16, 6) });
+
         side.Controls.Add(nav);
+        side.Controls.Add(discordRow);
         side.Controls.Add(status);
         side.Controls.Add(brand);
         return side;
@@ -896,6 +900,7 @@ public sealed class MainForm : Form
         }
         menu.Items.Add(fx);
         menu.Items.Add("Setup check", null, (_, _) => { ShowFromTray(); ShowPage("Setup check"); });
+        menu.Items.Add("Join our Discord", null, (_, _) => DiscordLink.OpenInvite());
         menu.Items.Add(new ToolStripSeparator());
         menu.Items.Add("Exit (fans go back to BIOS control)", null, (_, _) => ExitApp());
         return menu;

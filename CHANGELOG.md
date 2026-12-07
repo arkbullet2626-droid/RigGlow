@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- **Join our Discord** in the sidebar and the tray menu opens the Opifex Studios Discord.
+
 ## 1.0.0 — first public release
 
 - Lighting through OpenRGB: static color, breathing, color cycle, rainbow wave, two-color wave, gradient, comet, off.
